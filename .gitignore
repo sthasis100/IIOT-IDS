@@ -1,0 +1,16 @@
+# Data (too large for git)
+data/*.csv
+data/*.zip
+
+# Models
+models/*.pkl
+models/*.keras
+models/*.h5
+
+# Env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+logs/
