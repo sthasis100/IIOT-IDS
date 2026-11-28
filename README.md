@@ -5,6 +5,8 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.13+-orange?logo=tensorflow)](https://tensorflow.org)
 [![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-red?logo=streamlit)](https://streamlit.io)
 
+> Research pipeline, final report, poster and result plots: [iiot_ids_Auto](https://github.com/sthasis100/iiot_ids_Auto)
+
 ---
 
 ## 📖 Abstract
